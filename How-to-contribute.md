@@ -1,5 +1,3 @@
-_Guide to git for FJF n00bs_
-
 ### Lesson 1: Clone the repo
 1. In Terminal, navigate to the working directory of your choice
 2. Enter the following command: ```git clone https://github.com/comp307/speakup.git```
